@@ -1,0 +1,16 @@
+-- Task 3: Orders with successful payments
+--
+-- Show all orders that have at least one successful payment.
+--
+-- For each such order, show:
+--   - order id
+--   - user name
+--   - order amount
+--   - payment method
+--
+-- Only payments with status = 'success' should be considered.
+--
+-- Expected columns:
+--   order_id, user_name, amount, method
+
+-- TODO: write a query here

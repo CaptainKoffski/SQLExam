@@ -1,0 +1,17 @@
+-- Task 8: Create view user_stats
+--
+-- Create a VIEW named user_stats with the following columns:
+--   - user_id
+--   - user_name
+--   - total_orders      (number of orders)
+--   - total_amount      (sum of order amounts)
+--   - last_order_at     (timestamp of the latest order)
+--
+-- Only include users that have at least one order.
+--
+-- Use GROUP BY and aggregates.
+--
+-- Expected columns:
+--   user_id, user_name, total_orders, total_amount, last_order_at
+
+-- TODO: write CREATE VIEW ... AS SELECT ...

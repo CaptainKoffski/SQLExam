@@ -1,0 +1,20 @@
+-- Task 10: Running total of order amount per user
+--
+-- For each order, compute running total of amounts per user,
+-- ordered by created_at.
+--
+-- Show:
+--   - user_id
+--   - user_name
+--   - order_id
+--   - amount
+--   - created_at
+--   - running_total (sum of all previous + current orders for this user)
+--
+-- This usually uses a window function like:
+--   SUM(amount) OVER (PARTITION BY user_id ORDER BY created_at)
+--
+-- Expected columns:
+--   user_id, user_name, order_id, amount, created_at, running_total
+
+-- TODO: write a query here

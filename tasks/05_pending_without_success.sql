@@ -1,0 +1,19 @@
+-- Task 5: Pending payments without any successful payment
+--
+-- Find orders that:
+--   - have at least one payment with status = 'pending'
+--   - and have NO payments with status = 'success'
+--
+-- Show:
+--   - order id
+--   - user name
+--   - order amount
+--
+-- You can solve this using:
+--   - NOT EXISTS subquery
+--   - or GROUP BY + HAVING
+--
+-- Expected columns:
+--   order_id, user_name, amount
+
+-- TODO: write a query here

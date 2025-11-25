@@ -1,0 +1,19 @@
+-- Task 6: Last order per user
+--
+-- For each user, show their LAST order (by created_at).
+--
+-- Show:
+--   - user id
+--   - user name
+--   - order id
+--   - order amount
+--   - created_at
+--
+-- You can solve this with:
+--   - a subquery selecting MAX(created_at) per user
+--   - or a window function with ROW_NUMBER() OVER (...)
+--
+-- Expected columns:
+--   user_id, user_name, order_id, amount, created_at
+
+-- TODO: write a query here

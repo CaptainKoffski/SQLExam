@@ -1,0 +1,15 @@
+-- Task 7: Fill first_order_at in users
+--
+-- 1) Add a column first_order_at (TIMESTAMP) to users table
+--    (This is already done in db/init.sql, you just use it.)
+--
+-- 2) Update users.first_order_at so that it contains
+--    the timestamp of the earliest (MIN) order for each user.
+--
+-- Users without orders should have first_order_at = NULL.
+--
+-- This task expects:
+--   - one ALTER TABLE (if not already done)   [you can skip if using init.sql]
+--   - one UPDATE with subquery or JOIN
+
+-- TODO: write an UPDATE (and ALTER TABLE if needed for your database)

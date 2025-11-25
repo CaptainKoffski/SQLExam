@@ -1,0 +1,13 @@
+-- Task 1: User order statistics
+--
+-- Show for each user:
+--   - user name
+--   - number of orders (order_count)
+--   - total order amount (total_amount)
+--
+-- Include all users that have at least one order.
+--
+-- Expected columns:
+--   name, order_count, total_amount
+
+-- TODO: write a query here
